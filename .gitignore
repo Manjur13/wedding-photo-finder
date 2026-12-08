@@ -1,0 +1,13 @@
+# Build output
+.build/
+*.app
+.swiftpm/
+
+# Generated face model — recreate with tools/convert_facenet.py (see README)
+Models/*.mlpackage
+
+# Albums made from real photos — never commit personal pictures
+*.pdf
+
+# macOS
+.DS_Store
